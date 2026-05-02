@@ -1,0 +1,7 @@
+Model: RandomForestRegressor
+Target: Fuel_Consumed_kg
+Dataset: test_data.xlsx
+
+R2: 0.881059
+MAE: 1352.497604
+RMSE: 1789.122378
